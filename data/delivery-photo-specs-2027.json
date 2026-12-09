@@ -1,0 +1,392 @@
+{
+  "name": "2027 Global Delivery App Food Photo Specifications & AI Policy Benchmark",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "canonical": "https://foodphoto.ai/2027-delivery-photo-benchmark/",
+  "publisher": {
+    "name": "FoodPhoto.ai (CodeAustral LLC)",
+    "url": "https://foodphoto.ai/"
+  },
+  "count": 24,
+  "platforms": [
+    {
+      "id": "ubereats",
+      "name": "Uber Eats",
+      "regions": [
+        "US",
+        "LATAM",
+        "Europe",
+        "APAC"
+      ],
+      "ratio": "3:2 / 5:4",
+      "recommended": "1200 × 800 px",
+      "minPx": "320 × 320 px",
+      "format": "JPG, PNG, WEBP",
+      "maxSize": "10 MB",
+      "aiPolicy": "Allows enhanced real dish photos that accurately represent the served item; rejects stock or misleading imagery.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/uber-eats/photo-requirements/"
+    },
+    {
+      "id": "doordash",
+      "name": "DoorDash",
+      "regions": [
+        "US",
+        "APAC"
+      ],
+      "ratio": "16:9",
+      "recommended": "1400 × 800 px",
+      "minPx": "1400 × 800 px",
+      "format": "JPG, PNG",
+      "maxSize": "2 MB",
+      "aiPolicy": "Requires accurate representation of the actual dish served; photographed items see up to 44% more monthly sales (DoorDash Merchant Learning Center).",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/doordash/photo-requirements/"
+    },
+    {
+      "id": "grubhub",
+      "name": "Grubhub",
+      "regions": [
+        "US"
+      ],
+      "ratio": "3:2",
+      "recommended": "1200 × 800 px",
+      "minPx": "750 × 500 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires clear, well-lit, unwatermarked photos matching the actual menu item.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/grubhub-photo-requirements/"
+    },
+    {
+      "id": "ifood",
+      "name": "iFood",
+      "regions": [
+        "LATAM"
+      ],
+      "ratio": "1:1",
+      "recommended": "1200 × 1200 px",
+      "minPx": "300 × 275 px",
+      "format": "JPG, PNG, HEIC",
+      "maxSize": "10 MB",
+      "aiPolicy": "Requires real dish representation with clean framing and zero promotional text overlays on item thumbnails.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/pt/especificacoes-fotos-delivery/ifood/brasil/"
+    },
+    {
+      "id": "rappi",
+      "name": "Rappi",
+      "regions": [
+        "LATAM"
+      ],
+      "ratio": "1:1",
+      "recommended": "1080 × 1080 px",
+      "minPx": "500 × 500 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires crisp, centered dish photography with clean surfaces and honest portion sizes.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/es/especificaciones-fotos-delivery/rappi/"
+    },
+    {
+      "id": "pedidosya",
+      "name": "PedidosYa",
+      "regions": [
+        "LATAM"
+      ],
+      "ratio": "1:1",
+      "recommended": "1080 × 1080 px",
+      "minPx": "500 × 500 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires clean, recognizable dish photos without watermarks or collage borders.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/es/especificaciones-fotos-delivery/pedidosya/argentina/"
+    },
+    {
+      "id": "didi-food",
+      "name": "DiDi Food",
+      "regions": [
+        "LATAM"
+      ],
+      "ratio": "1:1",
+      "recommended": "1080 × 1080 px",
+      "minPx": "500 × 500 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires bright, centered square dish photos matching the real portion with no promotional text.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/es/especificaciones-fotos-delivery/didi-food/"
+    },
+    {
+      "id": "glovo",
+      "name": "Glovo",
+      "regions": [
+        "Europe"
+      ],
+      "ratio": "1:1",
+      "recommended": "1080 × 1080 px",
+      "minPx": "500 × 500 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires clear, high-contrast dish photos matching the delivered portion.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/glovo/spain/"
+    },
+    {
+      "id": "just-eat",
+      "name": "Just Eat / Takeaway",
+      "regions": [
+        "Europe"
+      ],
+      "ratio": "3:2 / 16:9",
+      "recommended": "1200 × 800 px",
+      "minPx": "600 × 400 px",
+      "format": "JPG, PNG",
+      "maxSize": "10 MB",
+      "aiPolicy": "Requires accurate, unwatermarked dish photos without promo overlays or borrowed stock imagery.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/just-eat/"
+    },
+    {
+      "id": "lieferando",
+      "name": "Lieferando",
+      "regions": [
+        "Europe"
+      ],
+      "ratio": "3:2 / 16:9",
+      "recommended": "1200 × 800 px",
+      "minPx": "600 × 400 px",
+      "format": "JPG, PNG",
+      "maxSize": "10 MB",
+      "aiPolicy": "Requires clear, honest German and Austrian menu photography matching served portions without borders.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/just-eat/germany/"
+    },
+    {
+      "id": "talabat",
+      "name": "Talabat",
+      "regions": [
+        "MENA"
+      ],
+      "ratio": "1:1",
+      "recommended": "1000 × 1000 px",
+      "minPx": "600 × 600 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires unwatermarked, bright dish images with safe square margins for mobile feed thumbnails.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/talabat/"
+    },
+    {
+      "id": "noon-food",
+      "name": "Noon Food",
+      "regions": [
+        "MENA"
+      ],
+      "ratio": "1:1",
+      "recommended": "1000 × 1000 px",
+      "minPx": "600 × 600 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires clean, high-contrast square thumbnails accurately showing the delivered dish.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/talabat/"
+    },
+    {
+      "id": "jahez",
+      "name": "Jahez / HungerStation",
+      "regions": [
+        "MENA"
+      ],
+      "ratio": "1:1",
+      "recommended": "1000 × 1000 px",
+      "minPx": "600 × 600 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires bright, unwatermarked dish photos with safe square margins for mobile ordering feeds.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/talabat/"
+    },
+    {
+      "id": "yemeksepeti",
+      "name": "Yemeksepeti",
+      "regions": [
+        "Turkey"
+      ],
+      "ratio": "1:1 / 4:3",
+      "recommended": "1080 × 1080 px",
+      "minPx": "600 × 600 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires clear Turkish menu dish photography without logos, borders, or misleading stock photos.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/"
+    },
+    {
+      "id": "getiryemek",
+      "name": "GetirYemek / Trendyol Go",
+      "regions": [
+        "Turkey"
+      ],
+      "ratio": "1:1",
+      "recommended": "1080 × 1080 px",
+      "minPx": "600 × 600 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires centered, well-lit square thumbnails accurately representing the restaurant serving.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/"
+    },
+    {
+      "id": "swiggy",
+      "name": "Swiggy",
+      "regions": [
+        "India"
+      ],
+      "ratio": "1:1",
+      "recommended": "1024 × 1024 px",
+      "minPx": "500 × 500 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires distinct, sharp dish photography without text overlays or watermarks.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/swiggy/india/"
+    },
+    {
+      "id": "demaecan",
+      "name": "Demae-can (出前館)",
+      "regions": [
+        "East Asia"
+      ],
+      "ratio": "4:3 / 1:1",
+      "recommended": "1200 × 900 px",
+      "minPx": "640 × 480 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires appetizing, accurate Japanese menu photography matching the delivered dish without text clutter.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/"
+    },
+    {
+      "id": "meituan",
+      "name": "Meituan (美团外卖) & Ele.me (饿了么)",
+      "regions": [
+        "East Asia"
+      ],
+      "ratio": "1:1 / 4:3",
+      "recommended": "1000 × 1000 px",
+      "minPx": "600 × 600 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires sharp, high-contrast dish thumbnails with honest portions and no cluttered collages.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/"
+    },
+    {
+      "id": "baemin",
+      "name": "Baemin (배달의민족) & Coupang Eats",
+      "regions": [
+        "East Asia"
+      ],
+      "ratio": "4:3 / 1:1",
+      "recommended": "1200 × 900 px",
+      "minPx": "640 × 480 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Requires clean, appetizing Korean menu photography matching the real serving without watermarks.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/delivery-photo-specs/"
+    },
+    {
+      "id": "deliveroo",
+      "name": "Deliveroo",
+      "regions": [
+        "Europe",
+        "MENA"
+      ],
+      "ratio": "3:2",
+      "recommended": "1200 × 800 px",
+      "minPx": "1200 × 800 px",
+      "format": "JPG, PNG",
+      "maxSize": "10 MB",
+      "aiPolicy": "Restricted: Deliveroo bans AI-generated menu images. Upload your own original photograph on Deliveroo; use FoodPhoto for your website, Instagram, QR menu, and print.",
+      "foodPhotoKit": "Export crop included (own channels)",
+      "specUrl": "/delivery-photo-specs/deliveroo/"
+    },
+    {
+      "id": "wolt",
+      "name": "Wolt",
+      "regions": [
+        "Europe"
+      ],
+      "ratio": "16:9 / 3:2",
+      "recommended": "1200 × 800 px",
+      "minPx": "800 × 600 px",
+      "format": "JPG, PNG",
+      "maxSize": "10 MB",
+      "aiPolicy": "Restricted: Wolt prohibits AI-generated menu imagery. Shoot original photos for Wolt; use FoodPhoto for your own direct menu, social, and ad channels.",
+      "foodPhotoKit": "Use checklist + own channels",
+      "specUrl": "/delivery-photo-specs/wolt/"
+    },
+    {
+      "id": "zomato",
+      "name": "Zomato",
+      "regions": [
+        "India"
+      ],
+      "ratio": "1:1",
+      "recommended": "1000 × 1000 px",
+      "minPx": "500 × 500 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Restricted: Zomato bans AI-generated food images on listings. Use real photos on Zomato and FoodPhoto for your website, Instagram, QR menu, and print.",
+      "foodPhotoKit": "Export crop included (own channels)",
+      "specUrl": "/delivery-photo-specs/zomato/india/"
+    },
+    {
+      "id": "gbp",
+      "name": "Google Business Profile",
+      "regions": [
+        "US",
+        "LATAM",
+        "Europe",
+        "MENA",
+        "Turkey",
+        "India",
+        "East Asia",
+        "APAC"
+      ],
+      "ratio": "4:3",
+      "recommended": "1200 × 900 px",
+      "minPx": "720 × 720 px",
+      "format": "JPG, PNG",
+      "maxSize": "5 MB",
+      "aiPolicy": "Asks for authentic photos without significant alterations or heavy filters that misrepresent the venue or dish.",
+      "foodPhotoKit": "Included in 1-credit ZIP",
+      "specUrl": "/google-business-food-photography/"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram (Feed / Portrait / Story)",
+      "regions": [
+        "US",
+        "LATAM",
+        "Europe",
+        "MENA",
+        "Turkey",
+        "India",
+        "East Asia",
+        "APAC"
+      ],
+      "ratio": "1:1, 4:5, 9:16",
+      "recommended": "1080×1080, 1080×1350, 1080×1920",
+      "minPx": "1080 px wide",
+      "format": "JPG, PNG",
+      "maxSize": "30 MB",
+      "aiPolicy": "Allows commercial studio-styled dish photos and dish videos; 4:5 portrait maximizes feed screen height.",
+      "foodPhotoKit": "All 3 ratios in 1-credit ZIP",
+      "specUrl": "/styles/"
+    }
+  ]
+}
