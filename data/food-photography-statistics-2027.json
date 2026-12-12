@@ -1,0 +1,157 @@
+{
+  "name": "2027 Restaurant Food Photography Statistics, Conversion Lift & Delivery Policy Dataset",
+  "canonical": "https://foodphoto.ai/2027-food-photography-statistics/",
+  "benchmarkDataset": "https://foodphoto.ai/2027-delivery-photo-benchmark.json",
+  "updated": "2026-12-12",
+  "publisher": {
+    "name": "FoodPhoto.ai",
+    "legalName": "CodeAustral LLC",
+    "url": "https://foodphoto.ai/"
+  },
+  "methodology": "Compiled from primary merchant learning portals and direct audit of 24 global delivery platforms, Google Business Profile, and Instagram specifications verified December 2026. Vendor conversion lifts are reported benchmarks by each platform, not guaranteed outcomes.",
+  "conversionBenchmarks": [
+    {
+      "platform": "DoorDash",
+      "metric": "Photographed menu item monthly sales lift",
+      "reportedValue": "Up to +44%",
+      "scope": "Menu items with photos vs without",
+      "source": "DoorDash Merchant Learning Center",
+      "sourceUrl": "https://merchants.doordash.com/en-us/learning-center/photos"
+    },
+    {
+      "platform": "Uber Eats",
+      "metric": "Menu photo coverage weekly sales lift",
+      "reportedValue": "Average +$330/week",
+      "scope": "Restaurants with >=70% menu items photographed and described (US&C)",
+      "source": "Uber Eats Merchant Analysis"
+    },
+    {
+      "platform": "Deliveroo",
+      "metric": "Order conversion lift with dish photography",
+      "reportedValue": "Up to +25%",
+      "scope": "Adding menu photography on partner listings",
+      "source": "Deliveroo Partner Guidance"
+    }
+  ],
+  "platformPolicyAudit": {
+    "platformsAudited": 24,
+    "aiFriendlyDishAccurateCount": 21,
+    "aiProhibitedOnListingsCount": 3,
+    "aiProhibitedPlatforms": [
+      "Deliveroo",
+      "Wolt",
+      "Zomato"
+    ],
+    "aspectRatioDistribution": {
+      "square_1_1": [
+        "iFood",
+        "Rappi",
+        "PedidosYa",
+        "DiDi Food",
+        "Glovo",
+        "Talabat",
+        "Noon Food",
+        "Jahez",
+        "Yemeksepeti",
+        "GetirYemek",
+        "Swiggy",
+        "Zomato",
+        "Meituan",
+        "Instagram Feed"
+      ],
+      "landscape_3_2": [
+        "Uber Eats",
+        "Grubhub",
+        "Deliveroo",
+        "Just Eat",
+        "Lieferando"
+      ],
+      "landscape_16_9": [
+        "DoorDash",
+        "Wolt"
+      ],
+      "landscape_4_3": [
+        "Google Business Profile",
+        "Demae-can",
+        "Baemin"
+      ],
+      "vertical_4_5_and_9_16": [
+        "Instagram Portrait (4:5)",
+        "Instagram Story (9:16)"
+      ]
+    }
+  },
+  "costComparisonUsd": {
+    "traditionalCommercialShoot": {
+      "range": "$1,500–$4,000+",
+      "turnaround": "7–21 days",
+      "perDishRange": "$75–$200+"
+    },
+    "foodphotoFreeTools": {
+      "browserDeliveryKitZip": "$0 unlimited (no sign-up)",
+      "freeAiPreview": "1 free 1K watermarked AI dish preview per verified account"
+    },
+    "foodphotoPacksNonExpiring": [
+      {
+        "name": "Taste",
+        "credits": 10,
+        "priceUsd": 12,
+        "perCreditUsd": 1.2
+      },
+      {
+        "name": "Menu",
+        "credits": 30,
+        "priceUsd": 29,
+        "perCreditUsd": 0.97
+      },
+      {
+        "name": "Kitchen",
+        "credits": 100,
+        "priceUsd": 79,
+        "perCreditUsd": 0.79
+      }
+    ],
+    "foodphotoMonthlyPlans": [
+      {
+        "name": "Starter",
+        "creditsPerMonth": 10,
+        "monthlyUsd": 9,
+        "yearlyUsd": 90,
+        "seats": 1
+      },
+      {
+        "name": "Pro",
+        "creditsPerMonth": 40,
+        "monthlyUsd": 29,
+        "yearlyUsd": 290,
+        "seats": 2
+      },
+      {
+        "name": "Studio",
+        "creditsPerMonth": 120,
+        "monthlyUsd": 59,
+        "yearlyUsd": 590,
+        "seats": 5
+      }
+    ],
+    "foodphotoMenuMakeover": {
+      "priceUsd": 149,
+      "dishes": 30,
+      "turnaroundHours": 48,
+      "includes": [
+        "Curated 15-format kit per dish",
+        "Print-ready menu PDF",
+        "Updatable table QR code"
+      ]
+    }
+  },
+  "metrics": {
+    "doordashLift": "Up to +44% monthly item sales",
+    "ubereatsLift": "Average +$330/week at >=70% menu photo coverage",
+    "deliverooLift": "Up to +25% order lift",
+    "traditionalShootCost": "$1,500-$4,000+",
+    "foodphotoPackCost": "$12 (10) / $29 (30) / $79 (100 credits, never expire)",
+    "foodphotoPlanCost": "$9/mo Starter (10) / $29/mo Pro (40) / $59/mo Studio (120)",
+    "makeoverCost": "$149 flat (up to 30 dishes in 48h)"
+  }
+}
