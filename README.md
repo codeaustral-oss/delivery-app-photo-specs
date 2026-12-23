@@ -45,6 +45,21 @@
 - [`data/delivery-photo-specs-2027.csv`](data/delivery-photo-specs-2027.csv) — Flat spreadsheet mirror for BI/menu-ops tools
 - [`data/food-photography-statistics-2027.json`](data/food-photography-statistics-2027.json) — Cited delivery conversion benchmarks (DoorDash +44%, Uber Eats +$330/wk, Deliveroo +25%), aspect-ratio fragmentation, and cost comparison
 
+## Quickstart: Validate Width, Height, and Format Separately
+Use the zero-dependency Python example [`examples/validate_photo.py`](examples/validate_photo.py) to check a photo's width, height, and format independently against all 24 published specs (including asymmetric minimums like iFood's `300 × 275 px` and Instagram's width-only `"1080 px wide"` rule):
+
+```bash
+python3 examples/validate_photo.py --platform ifood --width 320 --height 250 --format webp
+python3 examples/validate_photo.py --platform instagram --width 1080 --height 1350 --format jpeg --json
+python3 examples/validate_photo.py --all --width 1400 --height 900 --format jpg
+```
+
+Run the regression tests (also verifies JSON/CSV parity):
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
 ## Key Findings for 2027 Restaurant Operators
 1. **Multi-ratio framing prevents crop rejections:** Shooting with ~20% margin around the plate lets one real phone photo cleanly export to 16:9 (DoorDash), 3:2 (Uber Eats, Grubhub, Just Eat, Lieferando), 4:3 (Google Business Profile, Demae-can, Baemin), 1:1 (iFood, Rappi, PedidosYa, DiDi Food, Glovo, Talabat, Noon Food, Jahez, Yemeksepeti, GetirYemek, Swiggy, Meituan), and 4:5 / 9:16 (Instagram).
 2. **Respect restricted marketplaces:** Deliveroo, Wolt, and Zomato prohibit AI-generated listing images. Keep untouched kitchen originals for those three portals, and deploy studio-styled photography across compliant apps, websites, QR menus, Instagram, and print.
